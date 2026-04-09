@@ -1,0 +1,14 @@
+{
+  "name": "ollama-usage-plugin",
+  "owner": {
+    "name": "Strotmic"
+  },
+  "plugins": [
+    {
+      "name": "ollama-usage",
+      "source": "./",
+      "description": "Use Claude as architect while delegating tasks to local Ollama models",
+      "version": "1.0.0"
+    }
+  ]
+}
