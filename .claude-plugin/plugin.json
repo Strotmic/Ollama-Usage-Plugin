@@ -1,0 +1,10 @@
+{
+  "name": "ollama-usage",
+  "version": "1.0.0",
+  "description": "Use Claude as architect while delegating tasks to local Ollama models",
+  "author": {
+    "name": "Strotmic"
+  },
+  "keywords": ["ollama", "local-llm", "delegation"],
+  "repository": "https://github.com/Strotmic/Ollama-Usage-Plugin"
+}
