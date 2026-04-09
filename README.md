@@ -1,8 +1,24 @@
 # Ollama Bridge
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Claude Plugin](https://img.shields.io/badge/Claude-Plugin-orange)](https://claude.ai/code)
+
 Use Claude as the architect while delegating tasks to a local Ollama instance.
 
 Claude handles the high-level thinking — planning, structure, integration, and review. Ollama handles the grunt work — generating boilerplate, transforming text, writing variants, running sub-tasks fast and locally.
+
+## Installation
+
+```bash
+claude plugin install https://github.com/Strotmic/Ollama-Usage-Plugin
+```
+
+Or install from a local clone:
+
+```bash
+git clone https://github.com/Strotmic/Ollama-Usage-Plugin
+claude plugin install ./Ollama-Usage-Plugin
+```
 
 ## Prerequisites
 
@@ -43,3 +59,11 @@ Claude breaks down a task, crafts a precise prompt, delegates the sub-task to Ol
 ## How it works
 
 Ollama runs a local REST API at `http://localhost:11434`. This plugin calls that API using `curl` — no network access, no API keys, everything stays on your machine.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE)
